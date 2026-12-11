@@ -578,6 +578,30 @@
   .iphone-note { font-size: 13px; color: var(--text-muted); margin-top: 28px; }
   .iphone-subhead { font-size: 15px; font-weight: 700; color: var(--purple); margin: 32px 0 4px; scroll-margin-top: 76px; }
 
+  /* ── STORE BUTTONS ── */
+  .store-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .store-btns.left { justify-content: flex-start; margin-top: 28px; }
+  .store-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 22px 10px 18px;
+    background: #1a1a2e;
+    color: white;
+    border-radius: 14px;
+    text-decoration: none;
+    line-height: 1.15;
+    text-align: left;
+    transition: transform 0.15s, opacity 0.15s;
+  }
+  .store-btn:hover { transform: translateY(-2px); opacity: 0.92; }
+  .store-btn i { font-size: 28px; }
+  .store-btn small { display: block; font-size: 11px; font-weight: 500; opacity: 0.8; }
+  .store-btn strong { display: block; font-size: 17px; font-weight: 700; }
+  .hero .store-btns { margin-top: 18px; }
+  .cta-banner .store-btns { margin-bottom: 20px; }
+  .fallback-head { font-size: 20px; font-weight: 800; color: var(--text); margin-top: 56px; }
+
   /* ── CTA BANNER ── */
   .cta-banner {
     text-align: center;
@@ -644,6 +668,10 @@
     <div class="hero-btns">
       <a href="https://app.mycancerjourney.co.uk" class="btn-primary" target="_blank">Open the App</a>
       <a href="#features" class="btn-secondary">See Features</a>
+    </div>
+    <div class="store-btns">
+      <a href="https://apps.apple.com/gb/app/id6811174035" class="store-btn" target="_blank" rel="noopener"><i class="ti ti-brand-apple" aria-hidden="true"></i><span><small>Get it for iPhone</small><strong>App Store</strong></span></a>
+      <a href="https://play.google.com/store/apps/details?id=uk.co.mycancerjourney.app" class="store-btn" target="_blank" rel="noopener"><i class="ti ti-brand-google-play" aria-hidden="true"></i><span><small>Get it for Android</small><strong>Google Play</strong></span></a>
     </div>
   </div>
 </section>
@@ -945,15 +973,26 @@
 <!-- CTA -->
 <section class="cta-banner">
   <h2>Start your journey today</h2>
-  <p>My Cancer Journey is free to use and works on any phone or tablet — no app store download required.</p>
-  <a href="https://app.mycancerjourney.co.uk" class="btn-big" target="_blank">Open the App →</a>
+  <p>Free to download on iPhone and Android — or open it straight in your browser on any phone, tablet or computer.</p>
+  <div class="store-btns">
+    <a href="https://apps.apple.com/gb/app/id6811174035" class="store-btn" target="_blank" rel="noopener"><i class="ti ti-brand-apple" aria-hidden="true"></i><span><small>Get it for iPhone</small><strong>App Store</strong></span></a>
+    <a href="https://play.google.com/store/apps/details?id=uk.co.mycancerjourney.app" class="store-btn" target="_blank" rel="noopener"><i class="ti ti-brand-google-play" aria-hidden="true"></i><span><small>Get it for Android</small><strong>Google Play</strong></span></a>
+  </div>
+  <a href="https://app.mycancerjourney.co.uk" class="btn-big" target="_blank">Open in your browser →</a>
 </section>
 
 <!-- IPHONE INSTALL -->
 <section class="section iphone-section" id="install-iphone">
-  <div class="section-label">Available now — web app</div>
-  <h2>Install it like an app — no store needed</h2>
-  <p>Our dedicated iPhone and Android apps are on their way. Until then, add My Cancer Journey to your Home Screen in a few taps and use it just like any other app.</p>
+  <div class="section-label">Available now</div>
+  <h2>Get the app on iPhone and Android</h2>
+  <p>My Cancer Journey is on the App Store and Google Play. Download it to get offline medication reminders, camera uploads and the full app experience.</p>
+  <div class="store-btns left">
+    <a href="https://apps.apple.com/gb/app/id6811174035" class="store-btn" target="_blank" rel="noopener"><i class="ti ti-brand-apple" aria-hidden="true"></i><span><small>Get it for iPhone</small><strong>App Store</strong></span></a>
+    <a href="https://play.google.com/store/apps/details?id=uk.co.mycancerjourney.app" class="store-btn" target="_blank" rel="noopener"><i class="ti ti-brand-google-play" aria-hidden="true"></i><span><small>Get it for Android</small><strong>Google Play</strong></span></a>
+  </div>
+
+  <h3 class="fallback-head">Prefer not to use an app store?</h3>
+  <p>You can add My Cancer Journey to your Home Screen straight from your browser instead.</p>
 
   <h3 class="iphone-subhead" id="install-ios">On iPhone (Safari)</h3>
   <div class="iphone-steps">
@@ -999,7 +1038,6 @@
     </div>
   </div>
 
-  <p class="iphone-note">Our native Android app is currently in review with the Play Store and our iPhone app is coming soon — once they're live, we'll point you there instead.</p>
 </section>
 
 <!-- PRIVACY -->
