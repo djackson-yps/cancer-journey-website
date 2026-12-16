@@ -65,8 +65,9 @@
       <li><strong>Music preferences</strong> — saved playlist links</li>
       <li><strong>Resource links</strong> — links to websites you save</li>
       <li><strong>App settings</strong> — your preferences such as access passwords and visible pages</li>
+      <li><strong>Push address</strong> — in the iPhone and Android apps, a code your phone provides so we can send you notifications (see “Notifications and the App Icon” below)</li>
     </ul>
-    <p>We do not collect any data passively. Everything stored is data you have explicitly entered into the app.</p>
+    <p>Apart from your phone’s push address, which the iPhone and Android apps send us so notifications can reach you, everything stored is data you have explicitly entered into the app.</p>
   </div>
 
   <div class="card">
@@ -101,6 +102,14 @@
     </ul>
     <p>You control who is invited and can revoke access at any time from Settings. Invited users cannot access your private journal entries or documents you have locked.</p>
     <p>David Jackson, as developer, has administrative access to the Supabase database for maintenance and support purposes only, and does not routinely access user data.</p>
+  </div>
+
+  <div class="card">
+    <h2>Notifications and the App Icon</h2>
+    <p>In the iPhone and Android apps, a red number on the app icon shows how many new items are waiting for you, and you can also get a notification when something new is added to your journey or one you help with — for example, “Sarah added a new document to your journey”.</p>
+    <p>To deliver these, your phone gives the app a <strong>push address</strong> — a random code that lets us reach the app on that phone. It doesn't identify you on its own. We store it against your account. The notifications themselves are delivered by <strong>Apple Push Notification service</strong> on iPhone and <strong>Google Firebase Cloud Messaging</strong> on Android.</p>
+    <p>By default, notifications are worded generally and contain no health details. If you turn on “Show what was added” in Settings → New Item Alerts, the item’s title (such as an appointment’s name and date) is included. It then passes through Apple’s or Google’s service, and anyone who can see your lock screen may see it. You can turn notifications off in Settings → New Item Alerts or in your phone’s settings.</p>
+    <p>We delete a phone’s push address when you sign out of the app on that phone, when you delete your account, or when Apple or Google tell us it is no longer in use. We keep a record of notifications sent — the time, whether it was delivered and the number shown, but not the wording — for 7 days, to fix delivery problems.</p>
   </div>
 
   <div class="card">
