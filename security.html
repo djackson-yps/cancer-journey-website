@@ -68,7 +68,7 @@
         <div class="provider-icon">🗄️</div>
         <div>
           <div class="provider-name">Supabase (Database &amp; Authentication)</div>
-          <div class="provider-desc">All user data is stored in a PostgreSQL database managed by Supabase, hosted on Amazon Web Services (AWS) in the EU West region. Supabase is SOC 2 Type II certified.</div>
+          <div class="provider-desc">All user data is stored in a PostgreSQL database managed by Supabase, hosted on Amazon Web Services (AWS) in the EU (Stockholm, Sweden). Supabase is SOC 2 Type II certified.</div>
           <div class="provider-link"><a href="https://supabase.com/security" target="_blank">supabase.com/security →</a></div>
         </div>
       </div>
@@ -88,6 +88,14 @@
           <div class="provider-link"><a href="https://resend.com/security" target="_blank">resend.com/security →</a></div>
         </div>
       </div>
+      <div class="provider">
+        <div class="provider-icon">✨</div>
+        <div>
+          <div class="provider-name">Anthropic (Optional AI Features)</div>
+          <div class="provider-desc">If you allow AI features in the app, the relevant text or photo is sent to Anthropic's API in the United States for processing. AI features are optional, and the app works fully without them.</div>
+          <div class="provider-link"><a href="https://www.anthropic.com/legal/privacy" target="_blank">anthropic.com/legal/privacy →</a></div>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -102,8 +110,8 @@
 
   <div class="card">
     <h2>Access Control</h2>
-    <p>Your data can only be seen by you and people you explicitly invite. We enforce this at the database level using Supabase Row-Level Security (RLS) — meaning every database query is automatically filtered to the authenticated user's data, even if a bug existed in the application layer.</p>
-    <p>Invited users (Contributors and Viewers) are scoped to the data of the account owner only, and their access level is enforced server-side. Access can be revoked by the account owner at any time.</p>
+    <p>Your data can only be seen by you and people you explicitly invite. We enforce this at the database level using Supabase Row-Level Security (RLS), which checks who is signed in whenever your records are requested. As described in our Privacy Policy, our developer also has administrative access to the database for maintenance and support only.</p>
+    <p>Invited users (Contributors and Viewers) can only reach the journey they were invited to, and the database checks their role: Viewers can read but not make changes. Finer choices, such as hiding a page from Viewers or marking a note as private, are applied within the app. The account owner can revoke access at any time.</p>
   </div>
 
   <div class="card">
@@ -113,13 +121,13 @@
 
   <div class="card">
     <h2>Data Location</h2>
-    <p>All personal data is stored within the EU/UK region (AWS EU West). Data is not transferred to or processed in countries outside this region except where explicitly noted (e.g. email delivery via Resend, which operates under Standard Contractual Clauses).</p>
+    <p>The information you save in the app is stored in the EU, on AWS servers in Stockholm, Sweden. Some processing happens outside the EU and UK: email delivery via Resend, which operates under Standard Contractual Clauses, and, if you choose to use AI features, processing by Anthropic in the United States. The transfer to Anthropic is covered by its Data Processing Addendum, which incorporates the UK International Data Transfer Addendum and EU Standard Contractual Clauses.</p>
   </div>
 
   <div class="card">
     <h2>Third-Party Data Sharing</h2>
-    <p>We do not sell, rent, or share your personal data with any third party for advertising, analytics, or commercial purposes. The only third parties who may process your data are the infrastructure providers listed above, each acting as a data processor under our instructions.</p>
-    <p>No data is shared with AI providers. The food recognition feature uses on-device processing or a direct API call where applicable — your food photos and health information are never used to train AI models.</p>
+    <p>We do not sell, rent, or share your personal data with any third party for advertising, analytics, or commercial purposes. Your data is processed by the providers listed above to run the service. In the iPhone and Android apps, Apple and Google also deliver notifications to your phone, as explained in our Privacy Policy.</p>
+    <p>AI features are optional, and the app asks for your permission before any are used. When you use one, the relevant text or photo is sent to Anthropic's API for processing. This includes photos of food, medication boxes and letters, and journal entries you ask it to tidy up. We do not send your name or email address alongside it, and it is never used to train AI models. You can turn AI features off at any time in <strong>Settings → Your Data</strong>.</p>
   </div>
 
   <div class="card">
@@ -134,7 +142,7 @@
       <div class="pill">🔒 TLS 1.2+ in transit</div>
       <div class="pill">🔐 AES-256 at rest</div>
       <div class="pill">🛡️ Row-level security</div>
-      <div class="pill">🇬🇧 UK/EU data region</div>
+      <div class="pill">🇪🇺 Data stored in the EU</div>
       <div class="pill">🚫 No ads or tracking</div>
       <div class="pill">🙅 Data never sold</div>
       <div class="pill">✅ SOC 2 infrastructure</div>
