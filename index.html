@@ -3,11 +3,75 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Cancer Journey — Your personal companion app</title>
-<meta name="description" content="A compassionate app to help you and your loved ones manage the practical and emotional side of a cancer journey. Food diary, journal, appointments, medications and more.">
+<title>My Cancer Journey | Cancer Diary App for Patients &amp; Carers</title>
+<meta name="description" content="A private UK app for people with cancer and their carers. Keep appointments, medication, food, letters and feelings in one place. Try it free for 3 days.">
+<link rel="canonical" href="https://mycancerjourney.co.uk/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="My Cancer Journey">
+<meta property="og:locale" content="en_GB">
 <meta property="og:title" content="My Cancer Journey">
 <meta property="og:description" content="A compassionate app to help you manage the practical and emotional side of a cancer journey.">
-<meta property="og:url" content="https://mycancerjourney.co.uk">
+<meta property="og:url" content="https://mycancerjourney.co.uk/">
+<meta property="og:image" content="https://mycancerjourney.co.uk/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="My Cancer Journey. Everything in one gentle place.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://mycancerjourney.co.uk/#org",
+   "name": "My Cancer Journey",
+   "legalName": "My Cancer Journey Limited",
+   "url": "https://mycancerjourney.co.uk/",
+   "logo": "https://mycancerjourney.co.uk/icon-192.png",
+   "email": "support@mycancerjourney.co.uk",
+   "founder": {
+    "@type": "Person",
+    "name": "David Jackson"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://mycancerjourney.co.uk/#site",
+   "url": "https://mycancerjourney.co.uk/",
+   "name": "My Cancer Journey",
+   "inLanguage": "en-GB",
+   "publisher": {
+    "@id": "https://mycancerjourney.co.uk/#org"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "name": "My Cancer Journey",
+   "description": "A private UK app for people with cancer and their carers. Keep appointments, medication, food, letters and feelings in one place. Try it free for 3 days.",
+   "url": "https://mycancerjourney.co.uk/",
+   "image": "https://mycancerjourney.co.uk/share.png",
+   "operatingSystem": "iOS, Android",
+   "applicationCategory": "HealthApplication",
+   "installUrl": [
+    "https://apps.apple.com/gb/app/my-cancer-journey/id6811174035",
+    "https://play.google.com/store/apps/details?id=uk.co.mycancerjourney.app"
+   ],
+   "publisher": {
+    "@id": "https://mycancerjourney.co.uk/#org"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "3.99",
+    "priceCurrency": "GBP",
+    "description": "Monthly subscription after a 3-day free trial"
+   }
+  }
+ ]
+}
+</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
 <!-- Privacy-friendly analytics by Plausible -->
 <script async src="https://plausible.io/js/pa-28KPNKf37UU58FW8SNH3v.js"></script>
@@ -199,6 +263,9 @@
     max-width: 620px;
     line-height: 1.75;
   }
+
+  /* ── QUESTIONS ── */
+  .faq h3 { font-size: 18px; font-weight: 700; margin: 24px 0 6px; }
 
   /* ── STORY ── */
   .story-section {
@@ -663,9 +730,9 @@
 <!-- HERO -->
 <section class="hero">
   <div class="hero-inner">
-    <div class="hero-badge">Designed for people facing cancer</div>
+    <div class="hero-badge">For people with cancer and their carers</div>
     <h1>Your personal companion<br><span>through every step</span></h1>
-    <p>A caring app that helps you and your loved ones manage the practical and emotional side of a cancer journey — all in one private, secure place.</p>
+    <p>A caring, private cancer diary app for you and your loved ones. Keep your appointments, medication, food, letters and feelings together in one secure place.</p>
     <div class="hero-btns">
       <a href="https://app.mycancerjourney.co.uk" class="btn-primary" target="_blank">Open the App</a>
       <a href="#features" class="btn-secondary">See Features</a>
@@ -1041,6 +1108,26 @@
     </div>
   </div>
 
+</section>
+
+<!-- QUESTIONS -->
+<section class="section" id="questions">
+  <div class="section-label">Questions</div>
+  <h2>Common questions</h2>
+  <div class="faq">
+    <h3>What is My Cancer Journey?</h3>
+    <p>It’s a private app for people living with cancer. It keeps your appointments, medication, food diary, journal and hospital letters together, so you don’t have to hold it all in your head.</p>
+    <h3>Is it for one type of cancer?</h3>
+    <p>No. It’s for anyone with a cancer diagnosis, at any stage, and you only need to use the parts that help you.</p>
+    <h3>Can my family or carers use it too?</h3>
+    <p>Yes. You can invite people by email. Contributors can read and add things, and Viewers can only read the pages you choose. You can remove anyone at any time.</p>
+    <h3>Does it work without an internet connection?</h3>
+    <p>In the iPhone and Android apps, medication reminders still arrive when you’re offline, and you can open the app to see information already saved on your phone.</p>
+    <h3>How much does it cost?</h3>
+    <p>It’s free for 3 days, then £3.99 a month, or less with a yearly plan.</p>
+    <h3>Does it give medical advice?</h3>
+    <p>No. It helps you stay organised and supported. Always speak to your care team about your treatment, and call 999 in an emergency.</p>
+  </div>
 </section>
 
 <!-- PRIVACY -->
